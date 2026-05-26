@@ -1,0 +1,59 @@
+# ==============================================================================
+# AgriDeal Backend - Python Dependencies
+# ==============================================================================
+# This file lists the Python libraries required to run the AgriDeal FastAPI backend.
+# To install all dependencies, run:
+#     pip install -r requirements.txt
+# ==============================================================================
+
+# Core Framework & Web Server
+fastapi==0.115.8          # Modern, fast, high-performance web framework
+uvicorn==0.34.0            # Lightning-fast ASGI server implementation
+python-multipart==0.0.20   # Streaming multipart parser for handling file uploads
+
+# Database Integration (MongoDB & Async Driver)
+motor==3.7.0               # Asynchronous Python driver for MongoDB
+pymongo==4.11.1            # Official Python driver for MongoDB
+
+# Security & Authentication
+bcrypt==4.2.1              # Modern password hashing library
+passlib==1.7.4             # Password hashing utility supporting multiple schemes
+python-jose==3.3.0         # JSON Web Signature (JWS) and JSON Web Encryption (JWE) signatures
+six==1.17.0                # Python 2 and 3 compatibility utilities
+ecdsa==0.19.0              # ECDSA cryptographic signature library
+pyasn1==0.6.1              # ASN.1 types and codecs
+rsa==4.9                   # Pure-Python RSA implementation
+
+# Data Validation & Utilities
+pydantic==2.10.6           # Data validation and settings management using Python type hints
+pydantic_core==2.27.2      # Core validation logic for Pydantic
+email_validator==2.2.0     # Robust email address validation library
+python-dotenv==1.0.1       # Reads key-value pairs from a .env file and sets them as environment variables
+
+# Transitive & Utility Packages
+annotated-types==0.7.0
+anyio==4.8.0
+certifi==2025.1.31
+click==8.1.8
+colorama==0.4.6
+dnspython==2.7.0
+h11==0.14.0
+httpcore==1.0.7
+httptools==0.6.4
+httpx==0.28.1
+idna==3.10
+Jinja2==3.1.5
+jose==1.0.0
+markdown-it-py==3.0.0
+MarkupSafe==3.0.2
+mdurl==0.1.2
+Pygments==2.19.1
+rich==13.9.4
+rich-toolkit==0.13.2
+shellingham==1.5.4
+sniffio==1.3.1
+starlette==0.45.3
+typer==0.15.1
+typing_extensions==4.12.2
+watchfiles==1.0.4
+websockets==14.2
